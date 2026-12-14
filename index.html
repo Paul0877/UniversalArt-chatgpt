@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UniversalArt: explora un museo de arte en 3D.">
+  <title>UniversalArt | Museo 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <div id="scene" aria-label="Museo virtual 3D"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="UniversalArt inicio"><span class="brand-mark">U</span><span>UNIVERSAL<span class="brand-light">ART</span></span></a>
+      <div class="top-note"><span class="live-dot"></span> GALERÍA VIRTUAL · ACCESO LIBRE</div>
+      <button id="helpBtn" class="icon-button" aria-label="Ayuda">?</button>
+    </header>
+
+    <section class="intro" id="intro">
+      <div class="eyebrow">UN VIAJE POR LA HISTORIA DEL ARTE</div>
+      <h1>El arte no tiene<br><em>fronteras.</em></h1>
+      <p>Recorre un museo inspirado en la arquitectura clásica y descubre diez obras que cambiaron la historia.</p>
+      <button id="enterBtn" class="primary-button">ENTRAR AL MUSEO <span>↗</span></button>
+      <div class="intro-foot">EXPERIENCIA INMERSIVA · 360° · 10 OBRAS ICÓNICAS</div>
+    </section>
+
+    <aside class="instructions" id="instructions">
+      <button id="closeInstructions" class="close" aria-label="Cerrar">×</button>
+      <div class="eyebrow">CÓMO EXPLORAR</div>
+      <p><b>W A S D</b> o flechas para caminar</p>
+      <p><b>Ratón</b> para mirar alrededor en 360°</p>
+      <p><b>Clic</b> sobre una pintura para conocerla</p>
+      <p><b>Móvil:</b> usa el joystick y arrastra para mirar</p>
+      <button id="startWalk" class="primary-button small">COMENZAR RECORRIDO</button>
+    </aside>
+
+    <section class="painting-info" id="paintingInfo" aria-live="polite">
+      <button id="closeInfo" class="close" aria-label="Cerrar">×</button>
+      <div class="info-count" id="infoCount">OBRA 01 / 10</div>
+      <h2 id="infoTitle">La Gioconda</h2>
+      <div class="info-author" id="infoAuthor">Leonardo da Vinci · c. 1503–1519</div>
+      <p id="infoDescription"></p>
+      <div class="info-hint">EXPLORA LAS DEMÁS OBRAS EN EL PASILLO</div>
+    </section>
+
+    <div class="bottom-ui">
+      <div class="movement-hint"><span class="keycap">W</span><span class="keycap">A</span><span class="keycap">S</span><span class="keycap">D</span><span class="hint-label">MOVERSE</span></div>
+      <div class="gallery-progress"><span id="progressText">VESTÍBULO</span><div class="progress-track"><div id="progressBar"></div></div></div>
+      <button id="fullscreenBtn" class="fullscreen-button" title="Pantalla completa">⛶</button>
+    </div>
+
+    <div class="mobile-controls" id="mobileControls">
+      <div class="joystick" id="joystick"><div class="stick" id="stick"></div></div>
+      <div class="look-hint">ARRASTRA PARA MIRAR</div>
+    </div>
+
+    <div class="toast" id="toast">Haz clic en una pintura para descubrirla</div>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
